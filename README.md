@@ -1,5 +1,7 @@
 # NetSuite TypeScript SDF Project Template
 
+**Canonical home: [gitlab.com/idev-systems/labs/netsuite-ts-sdf-template](https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template)** — development, issues, and merge requests happen there. The GitHub copy is a read-only mirror.
+
 > **The modern foundation for high-integrity SuiteScript development.** This repository provides a pre-configured, professional-grade Developer Experience (DX) for NetSuite. It bridges the gap between traditional ERP scripting and modern software engineering by combining **TypeScript**, **SuiteCloud Development Framework (SDF)**, and **Biome** into a seamless local workflow.
 
 ## 🚀 Key Features
@@ -30,7 +32,7 @@ These steps establish your local environment and authenticate your NetSuite conn
 - **Clone the repository:**
 
   ```bash
-  git clone https://github.com/mattplant/netsuite-ts-sdf-template.git
+  git clone https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template.git
   cd netsuite-ts-sdf-template
   ```
 
@@ -108,14 +110,14 @@ Special thanks and attribution to:
 
 ## 👨‍💻 Author
 
-**Matt Plant** | *Senior NetSuite Software Engineer* *Bringing Software Engineering Rigor to the NetSuite Ecosystem.*
+**Matthew Plant** | [iDev Systems](https://idev.systems/)
 
-- **GitHub:** [@mattplant](https://github.com/mattplant)
+- **GitLab:** [@matt-plant](https://gitlab.com/matt-plant)
 - **Flagship Project:** [SuiteTools](https://github.com/mattplant/SuiteTools) (A React-based SPA built in TypeScript and deployed to NetSuite via SDF from a monorepo).
 
 ## ⚖️ Legal Disclaimer
 
-This repository is a personal, open-source project and is **not** affiliated with, endorsed by, or sponsored by Oracle Corporation or NetSuite. "Oracle", "NetSuite", "SuiteScript", and "SuiteCloud" are registered trademarks of Oracle Corporation.
+This repository is an open-source project of iDev Systems LLC and is **not** affiliated with, endorsed by, or sponsored by Oracle Corporation or NetSuite. "Oracle", "NetSuite", "SuiteScript", and "SuiteCloud" are registered trademarks of Oracle Corporation.
 
 The methodologies, architectural patterns, and code samples provided in this repository are for educational and demonstration purposes. Enterprise ERP environments are highly customized; therefore, you assume all risk associated with using this template. Always thoroughly test code and deployments in a NetSuite Sandbox environment prior to Production release.
 

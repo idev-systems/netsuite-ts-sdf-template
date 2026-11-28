@@ -13,12 +13,12 @@
     "engineering"
   ],
   "author": {
-    "name": "Matt Plant",
-    "url": "https://github.com/mattplant"
+    "name": "Matthew Plant",
+    "url": "https://idev.systems/"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/mattplant/netsuite-ts-sdf-template"
+    "url": "https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template"
   },
   "license": "MIT",
   "engines": {
