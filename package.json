@@ -20,6 +20,10 @@
     "type": "git",
     "url": "https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template"
   },
+  "homepage": "https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template",
+  "bugs": {
+    "url": "https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template/-/work_items"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=22.0.0",

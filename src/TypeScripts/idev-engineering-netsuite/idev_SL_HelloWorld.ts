@@ -1,6 +1,6 @@
 /**
- * iDev.Systems — Engineering NetSuite
- * https://github.com/mattplant/engineering-netsuite
+ * iDev Systems — NetSuite TypeScript SDF Project Template
+ * https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template
  *
  * Copyright (c) 2021–2026 Matthew Plant
  * Licensed under the MIT License. See LICENSE for details.
@@ -37,7 +37,7 @@ export const onRequest: EntryPoints.Suitelet.onRequest = (
     <div style="font-family: sans-serif; max-width: 640px; padding: 24px;">
       <h1 style="color: #2c5f8a;">🎉 Congratulations!</h1>
       <p style="font-size: 15px;">
-        Your <strong>Engineering NetSuite</strong> TypeScript SDF project is up and running.
+        Your <strong>NetSuite TypeScript SDF</strong> project is up and running.
       </p>
       <p style="font-size: 15px;">
         This page was rendered by a Suitelet written in TypeScript, compiled to AMD JavaScript,
@@ -49,10 +49,9 @@ export const onRequest: EntryPoints.Suitelet.onRequest = (
       </p>
       <hr style="border: none; border-top: 1px solid #ddd; margin: 24px 0;" />
       <p style="font-size: 13px; color: #888;">
-        Built with the
-        <a href="https://github.com/mattplant/engineering-netsuite" target="_blank" rel="noopener noreferrer"
-           style="color: #2c5f8a;">Engineering NetSuite</a>
-        methodology &mdash; modern software engineering rigor for NetSuite.
+        Built from
+        <a href="https://gitlab.com/idev-systems/labs/netsuite-ts-sdf-template" target="_blank" rel="noopener noreferrer"
+           style="color: #2c5f8a;">netsuite-ts-sdf-template</a>
       </p>
     </div>
   `;

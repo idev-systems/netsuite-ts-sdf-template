@@ -11,7 +11,7 @@
 - **Infrastructure as Code (IaC):** Leverage SDF to manage your NetSuite objects (Custom Records, Fields, Scripts) via XML within your Git-based workflow.
 - **Modern SuiteScript:** Native support for SuiteScript 2.1 (ES6+) features.
 
-**Example Implementation:** To see this template powering a production-grade React SPA within NetSuite, see [SuiteTools](https://github.com/mattplant/SuiteTools).
+**Example Implementation:** To see this template powering a production-grade React SPA within NetSuite, see [SuiteTools](https://gitlab.com/idev-systems/labs/SuiteTools).
 
 ## 🛠️ Requirements
 
@@ -70,7 +70,7 @@ This template includes a working Hello World example.
 **Files:**
 
 - TypeScript Source: `/src/TypeScripts/idev-engineering-netsuite/idev_SL_HelloWorld.ts`
-- Compiled Output: `/src/FileCabinet/SuiteScripts/idev-engineering-netsuite/idev.js` (auto-generated)
+- Compiled Output: `/src/FileCabinet/SuiteScripts/idev-engineering-netsuite/idev_SL_HelloWorld.js` (auto-generated)
 - Script Record: `/src/Objects/customscript_idev_sl_hello_world.xml` (includes deployment record)
 
 **To Test:**
@@ -113,7 +113,7 @@ Special thanks and attribution to:
 **Matthew Plant** | [iDev Systems](https://idev.systems/)
 
 - **GitLab:** [@matt-plant](https://gitlab.com/matt-plant)
-- **Flagship Project:** [SuiteTools](https://github.com/mattplant/SuiteTools) (A React-based SPA built in TypeScript and deployed to NetSuite via SDF from a monorepo).
+- **Flagship Project:** [SuiteTools](https://gitlab.com/idev-systems/labs/SuiteTools) (A React-based SPA built in TypeScript and deployed to NetSuite via SDF from a monorepo).
 
 ## ⚖️ Legal Disclaimer
 
