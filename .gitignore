@@ -12,18 +12,11 @@ node_modules/
 .yarn/install-state.gz
 .pnp.*
 
-# --- Engineering NetSuite Drafts ---
-# We keep the template in the repo, but ignore your active draft
-commit-draft.md
-
 # --- TypeScript / Build Output ---
 # We ignore the transpiled JS in the FileCabinet because it's derived from TS.
 # The TypeScript files are the "Source of Truth".
 src/FileCabinet/SuiteScripts/**/*.js
 src/FileCabinet/SuiteScripts/**/*.js.map
-
-# --- AI Tools ---
-.claude/
 
 # --- IDEs and Editors ---
 # IntelliJ / WebStorm
@@ -64,9 +57,6 @@ project.json
 .suitecloud/
 project.json.local
 .netrc
-
-# --- Engineering NetSuite Drafts ---
-commit-draft.md
 
 # --- Testing ---
 coverage/

@@ -3,8 +3,6 @@
     // Formatting and linting
     "biomejs.biome",
     // NetSuite
-    "Oracle.suitecloud-vscode-extension",
-    // Workspace
-    "johnpapa.vscode-peacock" // Peacock for workspace color to distinguish between multiple workspaces
+    "Oracle.suitecloud-vscode-extension"
   ]
 }
