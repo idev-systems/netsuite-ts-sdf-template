@@ -1,0 +1,55 @@
+# CI for the template: lint, build and test on every merge request and on main.
+# Deploying needs a NetSuite account, so it stays out of CI.
+# Node matches the minimum in package.json's engines; Yarn comes from its
+# packageManager field through Corepack.
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+default:
+  image: node:22-bookworm
+  interruptible: true
+
+variables:
+  # @oracle/suitecloud-cli downloads the SuiteCloud SDK when it is installed,
+  # and asks for its license first. Setting this accepts the Oracle Free Use
+  # Terms and Conditions for that download:
+  # https://www.oracle.com/downloads/licenses/oracle-free-license.html
+  npm_config_acceptsuitecloudsdklicense: "true"
+
+cache:
+  key:
+    files:
+      - yarn.lock
+  paths:
+    - .yarn-cache
+
+stages:
+  - check
+
+.check:
+  stage: check
+  before_script:
+    - node --version
+    - corepack enable
+    - yarn --version
+    - yarn install --frozen-lockfile --cache-folder .yarn-cache
+
+# One job per check, in one stage, so a failing lint does not hide a failing
+# test.
+lint:
+  extends: .check
+  script:
+    - yarn lint
+
+build:
+  extends: .check
+  script:
+    - yarn build
+
+test:
+  extends: .check
+  script:
+    - yarn test
