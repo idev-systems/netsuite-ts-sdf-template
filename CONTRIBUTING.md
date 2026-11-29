@@ -21,7 +21,7 @@
    ```
 
 5. Start the commit summary with the issue number and a type, such as `#18 docs: add the contributing guide`.
-6. Open a merge request against `main` and link the issue.
+6. Open a merge request against `main` and link the issue. Its title takes the same form as the commit summary: merge requests are squashed on merge, and the squashed commit takes the title. The pipeline runs the same three checks.
 
 ## License
 
